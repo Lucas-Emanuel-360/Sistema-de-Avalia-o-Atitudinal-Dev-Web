@@ -2,7 +2,7 @@
 
 Sistema web para registrar e acompanhar a avaliação atitudinal de estudantes. **Escopo da equipe:** o ciclo _observação → avaliação → devolutiva → diálogo_, com quatro perfis (professor, coordenação, estudante, responsável). A entidade central é o **estudante**; neste marco o sistema **lê** estudantes de um banco PostgreSQL (Supabase) e os exibe em uma aplicação Next.js hospedada na Vercel.
 
-**URL pública:** <PREENCHER-COM-A-URL-DA-VERCEL>
+**URL pública:** https://sistemaavaliacaoatitudinal.vercel.app/students
 
 **Integrantes:**
 
